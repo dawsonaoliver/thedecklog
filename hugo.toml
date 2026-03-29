@@ -1,0 +1,22 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Dawson Oliver"
+theme = "shibui"
+
+[params]
+  description = "Writing and photographs"
+
+[params.author]
+  name = "Dawson Oliver"
+  email = "dawsona.oliver@gmail.com"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 1
+
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
