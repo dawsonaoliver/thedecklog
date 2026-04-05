@@ -1,6 +1,6 @@
 baseURL = "/"
 languageCode = "en-us"
-title = "Dawson Oliver"
+title = "The Deck Log"
 theme = "shibui"
 
 [params]
@@ -12,11 +12,21 @@ theme = "shibui"
 
 [menu]
   [[menu.main]]
-    name = "Posts"
-    url = "/posts/"
+    name = "Notes"
+    url = "/notes/"
     weight = 1
+
+  [[menu.main]]
+    name = "Essays"
+    url = "/essays/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Photos"
+    url = "/photos/"
+    weight = 3
 
   [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 2
+    weight = 4
