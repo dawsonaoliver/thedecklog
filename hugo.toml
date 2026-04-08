@@ -1,4 +1,4 @@
-baseURL = "/"
+baseURL = "http://thedecklog.com/"
 languageCode = "en-us"
 title = "The Deck Log"
 theme = "shibui"
